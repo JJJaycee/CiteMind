@@ -1,0 +1,5 @@
+{
+  "name": "ScholarNote AI",
+  "description": "A professional academic reading assistant that generates structured, comprehensive reading notes from PDF literature using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
